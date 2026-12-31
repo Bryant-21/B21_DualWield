@@ -1,0 +1,50 @@
+[DualWield]
+# Set Offhand in the Pip-Boy puts the selected weapon into the left hand, or out of it: G and LB at first, both set on the
+# Keybindings page of the Fusion settings (Fusion Framework). On LB, View stands in where the Pip-Boy page uses LB.
+# A key outside the Pip-Boy that puts the offhand weapon away and draws it again: G at first, and no controller button.
+# Both are set on the Keybindings page of the Fusion settings, which lists them while this is true.
+bToggleKey = false
+# Messages in the corner of the screen about the left hand: the offhand weapon you set or cleared, what went into the hand,
+# or why nothing did. false = none.
+bNotifications = true
+# NPCs that draw a pistol and carry a second one hold and fire it with the left hand.
+bNPCs = true
+# Percent of NPCs with a pistol that get a second one like it when they draw (0 to 100; needs bNPCs). Never companions,
+# named NPCs, settlers or super mutants, and never a legendary gun. The second pistol can be looted.
+iSecondPistolChance = 25
+# Companions hold and fire a second pistol you give them with the left hand, whatever bNPCs says.
+bCompanions = true
+# Heavy guns (missile launcher, Fat Man, minigun, Gatling laser, flamer and any weapon with the heavy gun keyword) may
+# be dual wielded: in the left hand, or in the right hand beside a left-hand weapon or spell. false = a heavy gun is
+# always held with both hands.
+bHeavyWeapons = true
+# Writes what became of every attack click to B21_DualWield.log (which button, which hand, why a hand did not fire).
+bLogInput = false
+# Least seconds between two shots of a semi-automatic left gun.
+fSemiAutoSeconds = 0.2
+# Third person: seconds lowered guns get to come up before the left one fires.
+fRaiseSeconds = 0.15
+# How much longer a reload takes with a weapon in each hand, in percent: 0 (off), 25, 50, 75 or 100.
+iReloadPenalty = 25
+
+[Pose]
+# Seconds the guns take to go down for a reload and to come back up.
+fLowerSeconds = 0.25
+# First person: game units the guns drop below the view while reloading.
+fLowerDistance = 45.0
+# Third person: degrees in front of straight down the arms hang while reloading.
+fLowerDegrees = 20.0
+# Third person: degrees out to the side, away from the body, the arms hang while reloading.
+fLowerOutDegrees = 15.0
+# First person: game units each gun sits further out from the centre.
+fSpread = 3.0
+# Least game units from the centre line to each gun: the body's in third person, the view's in first person.
+fGap = 8.0
+# Seconds a left-hand melee weapon's swing takes.
+fSwingSeconds = 0.5
+# Degrees the left arm rises before the swing, and strikes through after it.
+fSwingDegrees = 45.0
+# Game units the left arm reaches forward as it strikes.
+fSwingReach = 10.0
+# A left-hand spell beside a weapon: seconds the arm takes to cross from one cast clip into the next.
+fCastSeconds = 0.1
